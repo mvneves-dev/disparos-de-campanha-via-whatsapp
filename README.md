@@ -1,5 +1,7 @@
 # Campanhas WhatsApp
 
+> **Aplicação online:** [https://mvneves-dev.github.io/disparos-de-campanha-via-whatsapp/](https://mvneves-dev.github.io/disparos-de-campanha-via-whatsapp/)
+
 Planeje campanhas individualizadas com segmentação local, revisão por contato, registro de consentimento e envio manual controlado.
 
 [![React](https://img.shields.io/badge/React-18.3.1-61DAFB?logo=react&logoColor=white)](https://react.dev/)
